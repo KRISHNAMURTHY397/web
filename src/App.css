@@ -1,0 +1,266 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+#ik0auj {
+  color: black;
+  width: 213px;
+  height: 214px;
+}
+
+#ikrcfv {
+  padding: 10px;
+  position: relative;
+  text-align: center;
+  background-color: rgba(255, 0, 0, 1);
+}
+
+#iagm9k {
+  font-size: 24pt;
+}
+
+#i8u5rj {
+  padding: 10px;
+  position: relative;
+  left: 1110px;
+  bottom: 260px;
+}
+
+#ifpv7r {
+  font-size: 14pt;
+}
+
+#iwgs4p {
+  padding: 10px;
+  position: relative;
+  left: 1000px;
+  bottom: 300px;
+}
+
+#iu6p4g {
+  font-size: 14pt;
+}
+
+#iqcebr {
+  padding: 10px;
+  position: relative;
+  bottom: 340px;
+  left: 920px;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+#imlyhh {
+  font-size: 14pt;
+  background-color: rgba(0, 30, 255, 0);
+  color: rgba(0, 0, 0, 1);
+}
+
+#iqqfbn {
+  padding: 10px;
+  position: relative;
+  left: 130px;
+  bottom: 100px;
+}
+
+#itceea {
+  color: black;
+  position: relative;
+  left: 50px;
+  bottom: 110px;
+  width: 219px;
+  height: 330px;
+  filter: unset;
+  backdrop-filter: unset;
+  transition: opacity 1s ease 0s;
+  box-shadow: 0 0 5px 0 black;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+#ir80g4 {
+  padding: 10px;
+  position: relative;
+  left: 80px;
+  bottom: 100px;
+}
+
+#iio1vt {
+  font-size: 14pt;
+}
+
+#ifhxts {
+  font-size: 14pt;
+}
+
+#igu25c {
+  color: black;
+  width: 218px;
+  height: 326px;
+  position: relative;
+  text-align: center;
+  left: 250px;
+  bottom: 110px;
+  box-shadow: 2px 0px 5px 0px black;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+#igbgul {
+  padding: 10px;
+  position: relative;
+  left: 500px;
+  bottom: 170px;
+}
+
+#ieuj2n {
+  font-size: 14pt;
+}
+
+#i564aj {
+  font-size: 14pt;
+}
+
+#iyl5jf {
+  color: black;
+  width: 215px;
+  height: 321px;
+  position: relative;
+  left: 430px;
+  bottom: 110px;
+  box-shadow: 0 0 5px 0 black;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+#izd9ts {
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  left: 370px;
+  bottom: 230px;
+}
+
+#iiil71 {
+  font-size: 14pt;
+}
+
+#ia5ah1 {
+  font-size: 14pt;
+}
+
+#icz9qc {
+  color: black;
+  width: 116px;
+  height: 121px;
+  position: relative;
+  bottom: 50px;
+  text-align: center;
+}
+
+#irishu {
+  color: black;
+  width: 390px;
+  height: 261px;
+  position: relative;
+  bottom: 230px;
+  box-shadow: 0 0 5px 0 black;
+  right: 380px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+#iytiou {
+  padding: 10px;
+  position: relative;
+  left: 500px;
+  bottom: 60px;
+  transform: translateX(10px);
+}
+
+#ikfp {
+  background-color: rgba(0, 34, 228, 0);
+}
+
+#i56he {
+  color: black;
+  text-align: right;
+  position: relative;
+  left: 750px;
+  width: 413px;
+  height: 232px;
+  top: 50px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+#i5msq {
+  font-size: 18pt;
+}
+
+#ipn2k {
+  font-size: 18pt;
+}
+
+#ivvo3 {
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  right: 250px;
+  bottom: 100px;
+}
+
+#imnyh {
+  font-size: 18pt;
+}
+
+#i7uqp {
+  font-size: 18pt;
+}
